@@ -1,0 +1,13 @@
+# outputs
+test_output/
+*_output/
+*.log
+*.root
+*.png
+*.pdf
+# ROOT ACLiC build files
+*.so
+*.d
+*.pcm
+# macOS
+.DS_Store
