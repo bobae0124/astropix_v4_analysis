@@ -1,0 +1,5 @@
+# Ba-133 runs. .csv/.root/no extension all OK. "#" = skip
+# all 3 Ba-133 runs are merged (old ba133_pixel_fit_indiv.C used only 0213, later python scripts only 0216)
+v4ba1331h_20260213-180442.root
+v4ba13324h_20260216-141002.root
+v4ba13344h_20260217-152204.root
